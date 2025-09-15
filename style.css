@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+
+
+
+
+
+button:hover{
+transform: scale(1.1);
+transition: all 0.3s;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.first-card{ 
+transform: scale(1.1);
+transition: all 0.3s;
+animation: fade-in 2s ease-in-out;
+}
+
+
+.second-card{ transform: scale(1.1);
+    transition: all 0.3s;
+    animation: fade-in 2s ease-in-out;}
+
+.third-card{ transform: scale(1.1);
+    transition: all 0.3s;
+    animation: fade-in 2s ease-in-out;}
+    
+
+body{
+background-image: url(proxy-image.jpeg);
+cursor: pointer;
+
+background-size: cover;
+background-repeat: no-repeat;}
+
+
+@keyframes fade-in {
+    0% { 
+        opacity: 0;
+        transform: scale(0.5);
+
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+    }
